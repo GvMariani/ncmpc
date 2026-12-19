@@ -12,6 +12,7 @@ BuildRequires:		meson >= 1.2
 BuildRequires:		ninja
 BuildRequires:		python-sphinx
 BuildRequires:		boost-devel
+BuildRequires:		pkgconfig(avahi-client)
 BuildRequires:		pkgconfig(fmt)
 BuildRequires:		pkgconfig(glib-2.0)
 BuildRequires:		pkgconfig(libmpdclient)
