@@ -2,9 +2,9 @@
 
 Summary:		Ncurses client for MPD
 Name:	ncmpc
-Version:		0.54
-Release:		2
-License:		GPLv2+
+Version:	0.56
+Release:	1
+License:	GPL-2.0-or-later
 Group:	Sound
 Url:	https://www.musicpd.org/clients/ncmpc/
 Source0:	https://www.musicpd.org/download/ncmpc/0/%{name}-%{version}.tar.xz
@@ -12,6 +12,7 @@ BuildRequires:		meson >= 1.2
 BuildRequires:		ninja
 BuildRequires:		python-sphinx
 BuildRequires:		boost-devel
+BuildRequires:		pkgconfig(avahi-client)
 BuildRequires:		pkgconfig(fmt)
 BuildRequires:		pkgconfig(glib-2.0)
 BuildRequires:		pkgconfig(libmpdclient)
